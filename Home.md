@@ -1,1 +1,1 @@
-Welcome to the dragons_dice_roller wiki!
+Welcome to the Dragon's Dice Roller wiki!
